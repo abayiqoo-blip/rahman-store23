@@ -25,7 +25,7 @@
       </div>
       <div class="flex items-center gap-4">
         <button id="openCartBtn" class="px-3 py-2 bg-indigo-600 text-white rounded-md">Keranjang (<span id="cartCount">0</span>)</button>
-        <a id="waContactTop" href="https://wa.me083147598665/v?text=Halo%20Rahman%20Store%2C%20saya%20ingin%20bertanya" target="_blank" class="px-3 py-2 border rounded-md text-green-600">Hubungi WA</a>
+        <a id="waContactTop" href="https://wa.me6283147598665/v?text=Halo%20Rahman%20Store%2C%20saya%20ingin%20bertanya" target="_blank" class="px-3 py-2 border rounded-md text-green-600">Hubungi WA</a>
       </div>
     </div>
   </header>
@@ -228,7 +228,7 @@
       text += `%0ATotal%3A%20Rp%20${total.toLocaleString('id-ID')}%0A%0A`; 
       text += 'Nama%3A%20%0ANomor%20WA%3A%20%0AAlamat%20(optional)%3A%20';
       const waNumber = '6281234567890'; // ganti dengan nomor Anda
-      const waUrl = `https://wa.me/083147598665?text=${text}`;
+      const waUrl = `https://wa.me/6283147598665?text=${text}`;
       window.open(waUrl, '_blank');
     }
 
@@ -237,7 +237,7 @@
       const p = PRODUCTS.find(x=>x.id===id);
       const waNumber = '6281234567890';
       const text = `Halo%20Rahman%20Store%2C%20apakah%20${encodeURIComponent(p.title)}%20masih%20tersedia%3F`;
-      window.open(`https://wa.me/083147598665?text=${text}`, '_blank');
+      window.open(`https://wa.me/6283147598665?text=${text}`, '_blank');
     }
 
     // Sell form -> create a message and open WA
@@ -251,7 +251,7 @@
       const price = encodeURIComponent(fd.get('price'));
       const waNumber = '6281234567890';
       const text = `Seller%20Listing%0ANama%3A%20${name}%0AWA%3A%20${wa}%0AJudul%3A%20${title}%0ADeskripsi%3A%20${desc}%0AHarga%3A%20Rp%20${price}`;
-      window.open(`https://wa.me/083147598665?text=${text}`, '_blank');
+      window.open(`https://wa.me/6283147598665?text=${text}`, '_blank');
     }
 
     // UI bindings
